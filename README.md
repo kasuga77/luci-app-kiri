@@ -23,6 +23,20 @@ Run the [Kiri](https://runkiri.com) container engine on an **OpenWrt soft router
 | **在线升级** | 一键检查新版本并从官方源升级：SHA-256 校验 → 解包 → 原子替换 → 自动重启，可回滚 |
 | **Docker 兼容** | 保留 `docker` CLI 与 `/var/run/docker.sock`，原有脚本、compose 文件无需改动 |
 
+### 界面截图
+
+**容器管理**
+
+![LuCI 的 Kiri 容器列表和新建容器表单](docs/screenshots/containers.jpg)
+
+**镜像管理**
+
+![LuCI 的 Kiri 镜像列表和清理操作](docs/screenshots/images.jpg)
+
+**引擎管理**
+
+![LuCI 的 Kiri 引擎状态、版本更新、存储和自检](docs/screenshots/engine.jpg)
+
 ### 为什么需要它
 
 官方只提供 `.deb` / `.rpm` 包，安装脚本会强制检查 **systemd**、**apt/dnf**：
@@ -255,6 +269,8 @@ Run the Kiri container engine on an **OpenWrt soft router** with a full LuCI man
 | **Engine** | Daemon state, start / stop / restart, engine info, storage usage, `kiri doctor` self-check |
 | **Online upgrade** | Check and install new Kiri releases from the official source: SHA-256 verification → unpack → atomic swap → restart, with rollback |
 | **Docker compatible** | Keeps the `docker` CLI and `/var/run/docker.sock`, so existing scripts and compose files work unchanged |
+
+[View the LuCI screenshots](#界面截图) for the Containers, Images, and Engine pages.
 
 ### Why this project exists
 
