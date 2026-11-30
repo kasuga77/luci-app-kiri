@@ -1,0 +1,19 @@
+# 构建产物
+*.ipk
+*.deb
+*.rpm
+dist/
+build/
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# 日志与临时文件
+*.log
+tmp/
+node_modules/
